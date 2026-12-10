@@ -74,6 +74,19 @@
     "remoteDatasetConfigUrl": "https://raw.githubusercontent.com/keplergl/kepler.gl-data/master/mvt_population/remote-dataset-config.json"
   },
   {
+    "id": "earth_at_night",
+    "label": "Earth at Night",
+    "queryType": "sample",
+    "imageUrl": "https://raw.githubusercontent.com/keplergl/kepler.gl-data/master/earth_at_night/preview.jpg",
+    "description": "Follow the lights of the Nile from Cairo to the Mediterranean, then rotate the globe to explore other cities at night.",
+    "detail": "The Black Marble bitmap shows a composite of cloud-free nighttime observations from the Suomi NPP satellite in 2016. Imagery from [NASA Earth Observatory](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/).",
+    "size": 0,
+    "visible": true,
+    "dataUrl": false,
+    "configUrl": "https://raw.githubusercontent.com/keplergl/kepler.gl-data/master/earth_at_night/config.json",
+    "remoteDatasetConfigUrl": "https://raw.githubusercontent.com/keplergl/kepler.gl-data/master/earth_at_night/remote-dataset-config.json"
+  },
+  {
     "id": "lake_lucerne_raster",
     "label": "Lake Lucerne Historic (Raster PMTiles)",
     "queryType": "sample",

@@ -1,0 +1,59 @@
+{
+  "version": "v1",
+  "config": {
+    "visState": {
+      "layers": [
+        {
+          "id": "black-marble",
+          "type": "bitmap",
+          "config": {
+            "dataId": "earth_at_night",
+            "label": "Black Marble (2016)",
+            "columns": {},
+            "isVisible": true,
+            "visConfig": {
+              "opacity": 1,
+              "showBounds": false,
+              "boundsWest": -180,
+              "boundsSouth": -85.05112878,
+              "boundsEast": 180,
+              "boundsNorth": 85.05112878
+            }
+          },
+          "visualChannels": {}
+        }
+      ]
+    },
+    "mapState": {
+      "latitude": 30,
+      "longitude": 32,
+      "zoom": 2.65,
+      "pitch": 0,
+      "bearing": 0,
+      "dragRotate": true,
+      "mapViewMode": "MODE_GLOBE",
+      "globe": {
+        "enabled": true,
+        "config": {
+          "basemap": false,
+          "atmosphere": true,
+          "hugeHalo": false,
+          "terminator": false,
+          "surfaceColor": [
+            9,
+            14,
+            26
+          ],
+          "backgroundColor": [
+            4,
+            9,
+            17
+          ]
+        }
+      }
+    },
+    "mapStyle": {
+      "styleType": "dark-matter"
+    }
+  }
+}
