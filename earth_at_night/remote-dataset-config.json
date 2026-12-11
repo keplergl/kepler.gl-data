@@ -1,0 +1,22 @@
+{
+  "info": {
+    "id": "earth_at_night",
+    "label": "Black Marble (2016)",
+    "format": "rows",
+    "type": "bitmap"
+  },
+  "data": {
+    "fields": [],
+    "rows": []
+  },
+  "metadata": {
+    "imageUrl": "https://raw.githubusercontent.com/keplergl/kepler.gl-data/master/earth_at_night/black-marble-2016.jpg",
+    "bounds": [
+      -180,
+      -85.05112878,
+      180,
+      85.05112878
+    ],
+    "isDataUri": false
+  }
+}

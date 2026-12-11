@@ -60,3 +60,7 @@ The data provided in this repo is public and located at the following URLs:
 - [Lake Lucerne Historic (Raster PMTiles)](./lake_lucerne_raster)
 
   Historic raster basemap around Lake Lucerne, Switzerland. Provided as a single PMTiles archive suitable for raster tile rendering.
+
+- [Earth at Night](./earth_at_night)
+
+  A globe with the 2016 Black Marble night lights composite from Suomi NPP. The bitmap uses Web Mercator and covers latitudes between 85.0511° S and 85.0511° N. The gallery preview shows the eastern Mediterranean in orthographic projection. [NASA Earth Observatory imagery and original files](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/).
